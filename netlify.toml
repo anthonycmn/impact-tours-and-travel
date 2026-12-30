@@ -120,6 +120,17 @@
   status = 200
   force = true
 
+# The New York post was live for a few hours at this address on Dec 30, 2026.
+[[redirects]]
+  from = "/blog/school-trip-to-new-york-city"
+  to = "/blog/tony-cimino-johnson-school-trip-to-new-york-city"
+  status = 301
+
+[[redirects]]
+  from = "/blog/school-trip-to-new-york-city.html"
+  to = "/blog/tony-cimino-johnson-school-trip-to-new-york-city"
+  status = 301
+
 [[redirects]]
   from = "/home"
   to = "/"

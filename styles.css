@@ -180,6 +180,14 @@ img{max-width:100%;display:block;}
 .prose ul{padding-left:1.15rem;margin:0 0 1.25rem;}
 .prose li{margin-bottom:.5rem;}
 .prose a{color:var(--orange);font-weight:600;}
+.prose ol{padding-left:1.35rem;margin:0 0 1.25rem;}
+.prose blockquote{margin:0 0 1.5rem;padding:1.1rem 1.4rem;border-left:4px solid var(--orange);background:var(--offwhite);border-radius:0 12px 12px 0;}
+.prose blockquote p:last-child{margin-bottom:0;}
+.prose__table{overflow-x:auto;margin:0 0 1.5rem;}
+.prose__table table{width:100%;border-collapse:collapse;font-size:.95rem;}
+.prose__table--wide table{min-width:36rem;}
+.prose__table th,.prose__table td{text-align:left;vertical-align:top;padding:.7rem .9rem .7rem 0;border-bottom:1px solid rgba(12,12,60,.12);}
+.prose__table th{font-family:"Outfit",sans-serif;color:var(--navy);border-bottom:2px solid var(--navy);}
 .prose .lede{font-size:clamp(1.1rem,1.8vw,1.35rem);font-family:"Outfit",sans-serif;color:var(--navy);line-height:1.45;margin-bottom:2rem;}
 .prose__contact{margin-top:3rem;padding-top:1.5rem;border-top:1px solid rgba(12,12,60,.12);font-size:.95rem;}
 
@@ -291,3 +299,6 @@ img{max-width:100%;display:block;}
   .bio-hero__photo{justify-self:start;max-width:340px;order:-1;}
   .author-box img{width:64px;height:64px;}
 }
+
+/* Drawn pictures on the travel posts: show the whole drawing */
+.post-page__hero.post-page__hero--art{aspect-ratio:3/2;}
